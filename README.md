@@ -24,7 +24,7 @@
 ## Jak działa zapis
 
 Postęp zapisuje się automatycznie w przeglądarce (`localStorage`). Bez konta, bez logowania, bez serwera –
-każde urządzenie ma swój własny postęp. Przycisk „Resetuj” czyści wszystko.
+każde urządzenie ma swój własny postęp. Przycisk „Wyczyść postęp” zaczyna od nowa.
 
 ## Na telefonie jak aplikacja
 
