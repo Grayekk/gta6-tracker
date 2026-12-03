@@ -23,7 +23,8 @@ Notes gracza z Vice City: odhaczaj misje, pilnuj rzeczy, które przepadają, i z
 - **Moje postępy** – misje fabularne podzielone na rozdziały, z checkboxami i paskiem postępu.
 - **Najlepsze zakończenie** – warunki, które trzeba spełnić przed końcem fabuły (np. 2 000 000 $ w Family Savings do końca rozdziału 5).
 - **Lista 100%** – wszystko, czego gra wymaga do pełnego ukończenia, z minimalnymi liczbami.
-- **Przydatne strony** – sprawdzone poradniki (także po polsku) i baza NiaMeowDB: fryzjerzy, tatuaże, ubrania, znajdźki, kody do sejfów, rzadkie auta i więcej.
+- **Przydatne strony** – sprawdzone poradniki (także po polsku).
+- **[Baza wiedzy](https://grayekk.github.io/gta6-tracker/baza.html)** – podstrona z ponad 60 działami bazy NiaMeowDB w kafelkach: fryzjerzy, tatuaże, ubrania, znajdźki, sejfy, auta, pieniądze, mapa i więcej.
 
 ### Jak działa zapis
 
@@ -50,7 +51,8 @@ A player's notebook from Vice City: tick off missions, keep an eye on missable s
 - **My progress** – story missions grouped by chapter, with checkboxes and progress bars.
 - **Best ending** – everything you need before the story ends (e.g. $2,000,000 in Family Savings by the end of chapter 5).
 - **Completion 100%** – everything the game requires for full completion, with the minimum counts.
-- **Useful links** – hand-picked guides for every mission, plus the NiaMeowDB database: barbers, tattoos, clothes, collectibles, safe codes, rare cars and more.
+- **Useful links** – hand-picked guides for every mission.
+- **[Knowledge base](https://grayekk.github.io/gta6-tracker/baza.html?lang=en)** – a subpage with 60+ NiaMeowDB sections as tiles: barbers, tattoos, clothes, collectibles, safes, cars, money, the map and more.
 
 ### How saving works
 

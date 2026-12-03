@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#d92a64">
+<title>GTA VI – baza wiedzy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff4ec,#171014);--card:light-dark(#ffffff,#22181d);--ink:light-dark(#1d1418,#f7e9ef);
+--mute:light-dark(#6d5a61,#b9a3ac);--line:light-dark(#f1d9cf,#3a2a31);
+--pink:light-dark(#d92a64,#ff5c92);--teal:light-dark(#0f7d86,#3cc2cc);--tip:light-dark(#e6f6f6,#132a2c)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0;letter-spacing:.01em}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+header{background:linear-gradient(170deg,#ff9a4a 0%,#ff5a6e 55%,#d92a64 100%);color:#2a0c16;position:relative;overflow:hidden}
+header .wrap{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:16px}
+.brand img{width:clamp(56px,9vw,76px);height:auto;border-radius:22%;box-shadow:0 6px 18px rgba(80,10,30,.28)}
+header h1{font-size:clamp(36px,6vw,52px);color:#fff}
+header p{margin:10px 0 0;max-width:56ch;color:#3a0f1e;font-weight:500}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:8px 18px;border-radius:10px;background:#fff;color:#b5174f;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(120,20,50,.25)}
+.sun{position:absolute;right:-60px;top:-40px;width:340px;height:340px;opacity:.5;z-index:0}
+.lang{position:absolute;top:14px;right:max(5vw,16px);z-index:2;display:flex;gap:2px;background:rgba(255,255,255,.9);border-radius:99px;padding:3px;box-shadow:0 4px 14px rgba(120,20,50,.2)}
+.lang a{min-width:44px;min-height:36px;display:flex;align-items:center;justify-content:center;border-radius:99px;font-weight:700;font-size:14px;text-decoration:none;color:#2a0c16}
+.lang a[aria-current]{background:#d92a64;color:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.chips a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
+a:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+input[type=search]{width:100%;font:16px Barlow,sans-serif;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;margin-bottom:22px}
+section{margin-bottom:34px}
+section h2{font-size:clamp(28px,4.5vw,38px);margin-bottom:14px}
+section h2 span{color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+.tile:hover{border-color:var(--pink);transform:translateY(-2px)}
+.tile b{font-size:17px}
+.tile b::after{content:" ↗";color:var(--pink)}
+.tile span{color:var(--mute);font-size:14px;line-height:1.4}
+.hidden{display:none!important}
+.empty{color:var(--mute)}
+.foot{color:var(--mute);font-size:14px;text-align:center;padding-bottom:40px}
+.foot a{color:var(--teal);font-weight:600}
+@media(max-width:600px){header.band{padding-top:64px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="band">
+<svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="c"><circle cx="100" cy="100" r="90"/></clipPath></defs><g clip-path="url(#c)"><rect width="200" height="200" fill="#ffd36b"/><g fill="#ff7a52"><rect y="112" width="200" height="8"/><rect y="132" width="200" height="11"/><rect y="154" width="200" height="14"/><rect y="178" width="200" height="22"/></g></g></svg>
+<nav class="lang" aria-label="Język / Language"><a href="?lang=pl" lang="pl" data-l="pl">PL</a><a href="?lang=en" lang="en" data-l="en">EN</a></nav>
+<div class="wrap">
+<div class="brand"><img src="logo.svg" alt=""><h1 id="t1"></h1></div>
+<p id="t2"></p>
+<a class="back" href="./" id="t3"></a>
+</div>
+</header>
+<nav class="chips" id="chips"></nav>
+<main class="band"><div class="wrap">
+<input type="search" id="q">
+<div id="list"></div>
+<p class="empty hidden" id="none"></p>
+</div></main>
+<p class="foot" id="foot"></p>
+<script>
+{
+const LANG=(()=>{try{const u=new URLSearchParams(location.search).get('lang');if(u==='pl'||u==='en'){localStorage.setItem('gta6lang',u);return u}return localStorage.getItem('gta6lang')||(/^pl/i.test(navigator.language||'')?'pl':'en')}catch(e){return 'pl'}})();
+const EN=LANG==='en',I=EN?1:0;
+document.querySelectorAll('.lang a').forEach(a=>{if(a.dataset.l===LANG)a.setAttribute('aria-current','true')});
+const M='https://meowdb.com/gta6/';
+// [id, [PL, EN], [[ścieżka, [nazwa PL, nazwa EN], [opis PL, opis EN]]]]
+const G=[
+['wyglad',['Wygląd','Looks'],[
+['barbers',['Fryzjerzy i salony','Barbers and salons'],['Fryzury, brody, kolory, makijaż i paznokcie Jasona i Lucii, z cenami i salonami.','Hairstyles, beards, colours, makeup and nails for Jason and Lucia, with prices and salons.']],
+['tattoos',['Tatuaże i piercing','Tattoos and piercings'],['Wszystkie wzory i salony tatuażu.','Every design and tattoo parlour.']],
+['clothes',['Ubrania','Clothes'],['Pełny katalog ubrań i sklepów.','The full clothing and store catalogue.']],
+['outfits',['Gotowe stroje','Outfits'],['Kompletne zestawy dla Jasona i Lucii.','Complete looks for Jason and Lucia.']],
+['fits',['Stylizacje graczy','Community fits'],['Zestawy wymyślone przez społeczność.','Outfits put together by the community.']],
+['watches',['Zegarki','Watches'],['Od tanich po luksusowe.','From cheap to luxury.']],
+['electronics',['Etui i słuchawki','Phone cases and headphones'],['Dodatki do telefonu.','Phone accessories.']],
+['body',['Sylwetka i waga','Body and weight'],['Jak jedzenie i trening zmieniają postać.','How food and exercise change your character.']]]],
+['postep',['Postęp, 100% i trofea','Progress, 100% and trophies'],[
+['checklist',['Interaktywna lista 100%','Interactive 100% checklist'],['Wszystko, co liczy się do pełnego ukończenia.','Everything that counts toward full completion.']],
+['collectibles',['Znajdźki','Collectibles'],['Wszystkie rodzaje przedmiotów do zebrania.','Every collectible type.']],
+['trophies',['Trofea i osiągnięcia','Trophies and achievements'],['Lista trofeów z poradami.','Trophy list with tips.']],
+['missables',['Rzeczy, które przepadają','Missables'],['Co zrobić, zanim zniknie na zawsze.','What to do before it is gone for good.']],
+['choices',['Wybory fabularne','Story choices'],['Co zmienia każdy wybór w misjach.','What each mission choice changes.']],
+['endings',['Zakończenia','Endings'],['Wszystkie zakończenia i ich warunki.','All endings and their conditions.']],
+['relationship',['Relacja Jasona i Lucii','Jason and Lucia\'s relationship'],['Jak budować związek – ważne dla zakończenia.','How to build it up – it matters for the ending.']],
+['stat-boosts',['Ulepszenia statystyk','Stat boosts'],['Jak podnieść umiejętności postaci.','How to raise your character\'s skills.']],
+['unique-weapons',['Unikatowe bronie','Unique weapons'],['Gdzie je zdobyć.','Where to get them.']],
+['wildlife/logbook',['Dziennik zwierząt','Wildlife logbook'],['Narzędzie do śledzenia zbadanych zwierząt.','A tool for tracking the animals you have studied.']],
+['easter-eggs',['Easter eggi','Easter eggs'],['Smaczki i ukryte nawiązania.','Hidden secrets and references.']],
+['how-long',['Ile trwa gra','How long to beat'],['Czas na fabułę, fabułę z pobocznymi i 100%.','Story, story plus sides, and 100%.']]]],
+['kasa',['Pieniądze i przestępstwa','Money and crime'],[
+['money',['Zarabianie pieniędzy','Making money'],['Przyda się do 2 000 000 $ na Family Savings.','Handy for the $2,000,000 Family Savings goal.']],
+['money/per-hour',['Kalkulator kasy na godzinę','Money per hour calculator'],['Porównanie, co opłaca się najbardziej.','Compare what pays best.']],
+['buckme',['BuckMe','BuckMe'],['Bank, oszczędności i progi nagród.','Banking, savings and reward tiers.']],
+['heists',['Skoki','Heists'],['Duże napady fabularne i poboczne.','Story and side heists.']],
+['robberies',['Napady','Robberies'],['Banki, sklepy i inne cele.','Banks, stores and other targets.']],
+['stick-ups',['Stick-upy','Stick-ups'],['Szybkie napady na sklepy.','Quick store hold-ups.']],
+['safe-codes',['Kody do sejfów','Safe codes'],['Wszystkie znane kody.','Every known code.']],
+['wanted-level',['Poziom poszukiwania','Wanted level'],['Jak działa policja i jak zgubić pościg.','How the police work and how to lose them.']],
+['criminal-profile',['Profil przestępcy','Criminal profile'],['Jak utrzymać Professional.','How to stay Professional.']],
+['gangs',['Gangi','Gangs'],['Gangi Leonidy i ich terytoria.','Leonida\'s gangs and their turf.']]]],
+['auta',['Auta','Cars'],[
+['vehicles',['Wszystkie pojazdy','All vehicles'],['Baza aut, motocykli, łodzi i samolotów.','Cars, bikes, boats and planes.']],
+['vehicles/compare',['Porównywarka aut','Compare cars'],['Zestaw dwa auta obok siebie.','Put two cars side by side.']],
+['rare-cars',['Rzadkie auta','Rare cars'],['Gdzie znaleźć rzadkie samochody.','Where to find rare cars.']],
+['best-cars',['Najlepsze auta','Best cars'],['Najszybsze i najbardziej opłacalne.','The fastest and best value.']],
+['owning-cars',['Posiadanie aut','Owning cars'],['Kupowanie, kradzież, ubezpieczenie.','Buying, stealing and insurance.']],
+['garages',['Garaże i kryjówki','Garages and safehouses'],['Gdzie trzymać auta i zapisywać grę.','Where to store cars and save.']],
+['mod-shops',['Warsztaty tuningowe','Mod shops'],['Ulepszenia i ich ceny.','Upgrades and prices.']],
+['paint-and-plates',['Lakiery i tablice','Paint and plates'],['Kolory, wykończenia i własne tablice.','Colours, finishes and custom plates.']]]],
+['baza',['Baza danych','Database'],[
+['weapons',['Bronie','Weapons'],['Wszystkie bronie ze statystykami.','Every weapon with stats.']],
+['best-weapons',['Najlepsze bronie','Best weapons'],['Co warto nosić przy sobie.','What is worth carrying.']],
+['missions',['Misje','Missions'],['Pełna lista misji.','The full mission list.']],
+['activities',['Aktywności','Activities'],['Minigry, sporty i zajęcia poboczne.','Minigames, sports and side activities.']],
+['places',['Miejsca i firmy','Places and businesses'],['Sklepy, lokale i punkty na mapie.','Stores, venues and points of interest.']],
+['wildlife',['Zwierzęta','Wildlife'],['Wszystkie gatunki Leonidy.','Every species in Leonida.']],
+['npcs',['Postacie poboczne','NPCs'],['Kogo spotkasz w świecie gry.','Who you meet around the world.']],
+['cheats',['Kody (cheaty)','Cheats'],['Uwaga: kody wyłączają trofea na daną sesję.','Note: cheats disable trophies for that session.']],
+['glitches',['Glitche','Glitches'],['Znane błędy i sztuczki.','Known bugs and exploits.']]]],
+['porady',['Porady i sterowanie','Tips and controls'],[
+['tips',['Porady na start','Beginner tips'],['Rzeczy, które warto wiedzieć od początku.','Things worth knowing from the start.']],
+['how-to',['Jak zrobić…','How to…'],['Krótkie odpowiedzi na częste pytania.','Quick answers to common questions.']],
+['phone',['Telefon','Phone'],['Aplikacje i co w nich jest.','The apps and what they do.']],
+['controls',['Sterowanie i HUD','Controls and HUD'],['Przyciski i elementy ekranu.','Buttons and on-screen elements.']],
+['best-settings',['Najlepsze ustawienia','Best settings'],['Grafika, dźwięk i sterowanie.','Graphics, audio and controls.']],
+['performance',['Wydajność','Performance'],['30 fps, PS5 Pro i Xbox.','30 fps, PS5 Pro and Xbox.']]]],
+['swiat',['Świat i fabuła','World and story'],[
+['map',['Mapa i regiony','Map and regions'],['Vice City, Keys, Grassrivers i reszta Leonidy.','Vice City, the Keys, Grassrivers and the rest of Leonida.']],
+['characters',['Postacie','Characters'],['Bohaterowie i ważne postacie fabuły.','The leads and key story characters.']],
+['cast',['Obsada','Cast'],['Aktorzy i aktorzy głosowi.','Actors and voice actors.']],
+['radio',['Radio i muzyka','Radio and music'],['Stacje i wszystkie utwory.','Stations and every song.']],
+['weather',['Pogoda i huragany','Weather and hurricanes'],['Jak działa pogoda w grze.','How in-game weather works.']]]],
+['media',['Zwiastuny i media','Trailers and media'],[
+['trailers',['Zwiastuny','Trailers'],['Wszystkie oficjalne trailery.','Every official trailer.']],
+['trailer-songs',['Muzyka ze zwiastunów','Trailer songs'],['Utwory użyte w trailerach.','The songs used in the trailers.']],
+['screenshots',['Zrzuty ekranu','Screenshots'],['Oficjalne screeny.','Official screenshots.']],
+['timeline',['Oś czasu','Timeline'],['Historia zapowiedzi i premiery.','The road to launch.']],
+['patch-notes',['Aktualizacje','Patch notes'],['Co zmieniały kolejne łatki.','What each update changed.']]]],
+['gra',['Gra i wydania','Game and editions'],[
+['editions',['Wydania','Editions'],['Czym różni się Standard od Ultimate.','How Standard and Ultimate differ.']],
+['collectors-edition',['Edycja kolekcjonerska','Collector\'s edition'],['Co jest w pudełku.','What is in the box.']],
+['file-size',['Rozmiar gry','File size'],['Ile miejsca potrzeba na dysku.','How much disk space you need.']],
+['languages',['Języki i oceny wiekowe','Languages and age ratings'],['Dostępne wersje językowe.','Available languages.']],
+['pc',['GTA VI na PC','GTA VI on PC'],['Co wiadomo o wersji PC.','What is known about the PC version.']],
+['online',['GTA VI Online','GTA VI Online'],['Tryb sieciowy.','The online mode.']]]]];
+const TX={t1:['GTA VI – baza wiedzy','GTA VI – knowledge base'],
+t2:['Wszystkie działy bazy NiaMeowDB w jednym miejscu: wygląd, znajdźki, auta, pieniądze, mapa i więcej. Kliknij kafelek, żeby otworzyć dział.','Every section of the NiaMeowDB database in one place: looks, collectibles, cars, money, the map and more. Click a tile to open that section.'],
+t3:['← Wróć do trackera','← Back to the tracker'],q:['Szukaj działu…','Search sections…'],none:['Nic nie pasuje do wyszukiwania.','Nothing matches your search.'],
+foot:['Dane i opisy w działach: <a href="https://meowdb.com/gta6" target="_blank" rel="noopener">NiaMeowDB</a> (strona po angielsku). Nieoficjalny projekt fanowski.','Data and write-ups in each section: <a href="https://meowdb.com/gta6" target="_blank" rel="noopener">NiaMeowDB</a>. Unofficial fan project.']};
+document.documentElement.lang=LANG;document.title=TX.t1[I];
+['t1','t2','t3','none'].forEach(k=>document.getElementById(k).textContent=TX[k][I]);
+document.getElementById('foot').innerHTML=TX.foot[I];
+const q=document.getElementById('q');q.placeholder=TX.q[I];q.setAttribute('aria-label',TX.q[I]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('chips').innerHTML=G.map(([id,n])=>`<a href="#${id}">${esc(n[I])}</a>`).join('');
+document.getElementById('list').innerHTML=G.map(([id,n,a])=>`<section id="${id}"><h2>${esc(n[I])}</h2><div class="grid">${a.map(([p,t,d])=>`<a class="tile" href="${M+p}" target="_blank" rel="noopener" data-k="${esc((t.join(' ')+' '+d.join(' ')).toLowerCase())}"><b>${esc(t[I])}</b><span>${esc(d[I])}</span></a>`).join('')}</div></section>`).join('');
+q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();let any=0;
+document.querySelectorAll('#list section').forEach(s=>{let v=0;s.querySelectorAll('.tile').forEach(e=>{const ok=!t||e.dataset.k.includes(t);e.classList.toggle('hidden',!ok);v+=ok});s.classList.toggle('hidden',!v);any+=v});
+document.getElementById('none').classList.toggle('hidden',!!any)});
+}
+</script>
+</body>
+</html>
