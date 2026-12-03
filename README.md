@@ -24,12 +24,20 @@ Notes gracza z Vice City: odhaczaj misje, pilnuj rzeczy, które przepadają, i z
 - **Najlepsze zakończenie** – warunki, które trzeba spełnić przed końcem fabuły (np. 2 000 000 $ w Family Savings do końca rozdziału 5).
 - **Lista 100%** – wszystko, czego gra wymaga do pełnego ukończenia, z minimalnymi liczbami.
 - **Przydatne strony** – sprawdzone poradniki (także po polsku).
+- **Notatki** – przy każdej pozycji ołówek ✎ otwiera pole na własną notatkę (wyszukiwarka też je przeszukuje).
+- **Tylko to, co przepada** – filtr pokazujący wyłącznie rzeczy, które można przegapić, i punkty bez powrotu.
 - **[Baza wiedzy](https://grayekk.github.io/gta6-tracker/baza.html)** – podstrona z ponad 60 działami bazy NiaMeowDB w kafelkach: fryzjerzy, tatuaże, ubrania, znajdźki, sejfy, auta, pieniądze, mapa i więcej.
 
 ### Jak działa zapis
 
-Postęp zapisuje się automatycznie w przeglądarce (`localStorage`). Bez konta, bez logowania, bez serwera –
-każde urządzenie ma swój własny postęp. Przycisk „Wyczyść postęp” zaczyna od nowa.
+Postęp zapisuje się automatycznie w przeglądarce (`localStorage`). Bez konta, bez logowania, bez serwera.
+Przycisk **Kopia postępu** pozwala go zabezpieczyć i przenieść:
+
+- **Pobierz plik / Wczytaj z pliku** – kopia zapasowa w pliku `.json` (np. przed czyszczeniem przeglądarki).
+- **Kod QR** – zeskanuj go telefonem, a tracker otworzy się z Twoim postępem.
+- **Link z postępem** – skopiuj i otwórz na innym urządzeniu albo wklej w pole „Wczytaj kod”.
+
+Przycisk „Wyczyść postęp” zaczyna od nowa.
 
 ### Język
 
@@ -38,7 +46,7 @@ Przełącznik **PL / EN** jest w prawym górnym rogu. Postęp jest wspólny dla 
 ### Na telefonie jak aplikacja
 
 Otwórz stronę w telefonie i wybierz **Dodaj do ekranu głównego** (Safari: przycisk Udostępnij, Chrome: menu ⋮).
-Tracker uruchomi się na pełnym ekranie, z własną ikoną. Jasny i ciemny motyw dopasowują się do ustawień systemu.
+Tracker uruchomi się na pełnym ekranie, z własną ikoną, i działa też bez internetu. Jasny i ciemny motyw dopasowują się do ustawień systemu.
 
 ---
 
@@ -52,12 +60,20 @@ A player's notebook from Vice City: tick off missions, keep an eye on missable s
 - **Best ending** – everything you need before the story ends (e.g. $2,000,000 in Family Savings by the end of chapter 5).
 - **Completion 100%** – everything the game requires for full completion, with the minimum counts.
 - **Useful links** – hand-picked guides for every mission.
+- **Notes** – the ✎ pencil on every row opens a box for your own note (search looks through notes too).
+- **Only missables** – a filter that shows just the things you can miss and the points of no return.
 - **[Knowledge base](https://grayekk.github.io/gta6-tracker/baza.html?lang=en)** – a subpage with 60+ NiaMeowDB sections as tiles: barbers, tattoos, clothes, collectibles, safes, cars, money, the map and more.
 
 ### How saving works
 
-Progress saves automatically in your browser (`localStorage`). No account, no login, no server –
-each device keeps its own progress. The “Clear progress” button starts over.
+Progress saves automatically in your browser (`localStorage`). No account, no login, no server.
+The **Backup & sync** button lets you keep it safe and move it around:
+
+- **Download file / Load from file** – a `.json` backup (e.g. before clearing your browser).
+- **QR code** – scan it with your phone and the tracker opens with your progress.
+- **Progress link** – copy it and open it on another device, or paste it into “Load code”.
+
+The “Clear progress” button starts over.
 
 ### Language
 
@@ -66,7 +82,7 @@ The **PL / EN** switch is in the top-right corner. Progress is shared between bo
 ### On your phone, like an app
 
 Open the page on your phone and choose **Add to Home Screen** (Safari: Share button, Chrome: ⋮ menu).
-The tracker opens full screen with its own icon. Light and dark themes follow your system settings.
+The tracker opens full screen with its own icon and works offline too. Light and dark themes follow your system settings.
 
 ---
 

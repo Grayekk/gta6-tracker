@@ -172,5 +172,6 @@ document.querySelectorAll('#list section').forEach(s=>{let v=0;s.querySelectorAl
 document.getElementById('none').classList.toggle('hidden',!!any)});
 }
 </script>
+<script>if("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});</script>
 </body>
 </html>
